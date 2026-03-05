@@ -1,0 +1,94 @@
+.about-section {
+  background-color: #111;
+  color: #fff;
+  padding: 80px 0;
+  min-height: 100vh;
+}
+
+.header-content {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.bg-title {
+  font-size: 8rem;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.05);
+  letter-spacing: 10px;
+  margin: 0;
+}
+
+.main-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.yellow {
+  color: #ffb400;
+}
+
+.section-subtitle {
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+}
+
+.personal-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.detail-item span {
+  color: #999;
+  margin-right: 5px;
+}
+
+.download-btn {
+  margin-top: 40px;
+  background: transparent;
+  border: 1px solid #ffb400;
+  color: #fff;
+  padding: 15px 35px;
+  border-radius: 35px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #ffb400;
+  color: #000;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.stat-box {
+  border: 1px solid #333;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.stat-number {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffb400;
+}
+
+.stat-text {
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  color: #ccc;
+  display: block;
+  margin-top: 10px;
+}

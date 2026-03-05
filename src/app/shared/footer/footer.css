@@ -1,0 +1,41 @@
+.footer {
+  background-color: #111;
+  padding: 50px 0;
+  border-top: 1px solid #222;
+  color: white;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background: #1a1a1a;
+  color: #ffc107;
+  border-radius: 50%;
+  margin: 0 10px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #333;
+}
+
+.social-links a:hover {
+  background: #ffc107;
+  color: #000;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.yellow {
+  color: #ffc107;
+  font-weight: bold;
+}

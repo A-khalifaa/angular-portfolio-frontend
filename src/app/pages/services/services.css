@@ -1,0 +1,20 @@
+.services-padding {
+  padding: 80px 0;
+  background: #111;
+}
+.service-box {
+  background: #1a1a1a;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: 0.4s;
+}
+.service-box i {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.service-box:hover {
+  transform: translateY(-10px);
+  border-color: #ffc107;
+}

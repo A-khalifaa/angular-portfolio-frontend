@@ -1,0 +1,100 @@
+<div class="dashboard-container container mt-5 pt-5">
+  <h2 class="text-warning mb-4"><i class="fa fa-cogs"></i> Admin Dashboard</h2>
+
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card bg-dark text-white border-secondary p-4 shadow">
+        <h4 class="yellow mb-3">{{ isEditMode ? 'Edit Project' : 'Add New Project' }}</h4>
+        <form #projectForm="ngForm">
+          <div class="mb-3">
+            <input
+              type="text"
+              name="title"
+              [(ngModel)]="projectObj.title"
+              class="form-control custom-input"
+              placeholder="Project Title"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <input
+              type="text"
+              name="category"
+              [(ngModel)]="projectObj.category"
+              class="form-control custom-input"
+              placeholder="Category"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <input
+              type="text"
+              name="image"
+              [(ngModel)]="projectObj.image"
+              class="form-control custom-input"
+              placeholder="Image URL"
+              required
+            />
+          </div>
+          <div class="mb-3">
+            <textarea
+              name="description"
+              [(ngModel)]="projectObj.description"
+              class="form-control custom-input"
+              placeholder="Description"
+            ></textarea>
+          </div>
+
+          <button
+            type="button"
+            (click)="saveProject(projectForm)"
+            [disabled]="!projectForm.valid"
+            [class]="isEditMode ? 'btn btn-success w-100 fw-bold' : 'btn btn-warning w-100 fw-bold'"
+          >
+            <i [class]="isEditMode ? 'fa fa-save' : 'fa fa-plus'"></i>
+            {{ isEditMode ? ' Update Project' : ' Save Project' }}
+          </button>
+
+          <button
+            *ngIf="isEditMode"
+            type="button"
+            (click)="resetDashboard(projectForm)"
+            class="btn btn-outline-light w-100 mt-2 btn-sm"
+          >
+            Cancel Edit
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-md-8">
+      <div class="table-responsive card bg-dark border-secondary">
+        <table class="table table-dark table-hover mb-0">
+          <thead>
+            <tr>
+              <th>Project Name</th>
+              <th>Category</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let proj of projects">
+              <td>{{ proj.title }}</td>
+              <td>
+                <span class="badge bg-secondary">{{ proj.category }}</span>
+              </td>
+              <td>
+                <button (click)="onEdit(proj)" class="btn btn-info btn-sm me-2">
+                  <i class="fa fa-edit"></i> Edit
+                </button>
+                <button (click)="onDelete(proj._id)" class="btn btn-danger btn-sm">
+                  <i class="fa fa-trash"></i> Delete
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
